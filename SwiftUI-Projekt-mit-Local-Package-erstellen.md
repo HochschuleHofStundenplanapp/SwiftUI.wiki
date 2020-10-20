@@ -26,7 +26,21 @@ _**Wichtig:**_ Es muss darauf geachtet werden, dass
 
 # 5. Library Code und SwiftUI Code anpassen
 
+## Library Code
+
+Notwendige Änderungen: 
+* Public-Modifier für Struct und Field einfügen
+* `public init()` Block einfügen
+
 [[https://github.com/HochschuleHofStundenplanapp/SwiftUI/blob/main/WikiImages/SwiftUILocalPackage/updateLibraryCode.png|alt=updateLibraryCode]]
+
+## SwiftUI Code
+
+Notwendige Änderungen: 
+* Import ergänzen
+* Library benutzen
+
+
 [[https://github.com/HochschuleHofStundenplanapp/SwiftUI/blob/main/WikiImages/SwiftUILocalPackage/updateSwiftUICode.png|alt=updateSwiftUICode]]
 
 # 6. Projekt ausführen
